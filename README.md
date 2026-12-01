@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0036-valid-sudoku](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0141-linked-list-cycle) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0059-spiral-matrix-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0063-unique-paths-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0064-minimum-path-sum) |
+| [0073-set-matrix-zeroes](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Tree
 |  |
