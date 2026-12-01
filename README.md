@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1447-simplified-fractions) |
 | [1486-xor-operation-in-an-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1486-xor-operation-in-an-array) |
 | [3360-stone-removal-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3360-stone-removal-game) |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0374-guess-number-higher-or-lower](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0633-sum-of-square-numbers](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0875-koko-eating-bananas](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0875-koko-eating-bananas) |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
 ## String Matching
 |  |
 | ------- |
@@ -476,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1447-simplified-fractions) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Sliding Window
@@ -496,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
 ## Interactive
 |  |
 | ------- |
@@ -516,10 +520,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Euclidean Algorithm
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1447-simplified-fractions) |
 ## Greatest Common Divisor
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1447-simplified-fractions) |
 ## Prefix Sum
 |  |
@@ -634,4 +640,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0146-lru-cache) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
