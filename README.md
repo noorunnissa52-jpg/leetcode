@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0139-word-break](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0140-word-break-ii) |
 | [0141-linked-list-cycle](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0146-lru-cache) |
 | [0160-intersection-of-two-linked-lists](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0125-valid-palindrome) |
 | [0139-word-break](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0140-word-break-ii) |
 | [0168-excel-sheet-column-title](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0242-valid-anagram) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0189-rotate-array) |
@@ -174,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0140-word-break-ii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -333,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0120-triangle](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0140-word-break-ii) |
 | [0198-house-robber](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0322-coin-change) |
 | [0392-is-subsequence](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0392-is-subsequence) |
@@ -344,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0140-word-break-ii) |
 ## Greedy
 |  |
 | ------- |
@@ -363,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0052-n-queens-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0078-subsets) |
+| [0140-word-break-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0140-word-break-ii) |
 | [0401-binary-watch](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0401-binary-watch) |
 ## Divide and Conquer
 |  |
