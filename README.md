@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0496-next-greater-element-i) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Math
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0551-student-attendance-record-i](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0551-student-attendance-record-i) |
 | [0844-backspace-string-compare](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0844-backspace-string-compare) |
 | [1447-simplified-fractions](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1447-simplified-fractions) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2288-apply-discount-to-prices](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2288-apply-discount-to-prices) |
 | [3884-first-matching-character-from-both-ends](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Array
