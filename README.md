@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1901-find-a-peak-element-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [2974-minimum-number-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2974-minimum-number-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Trie
 |  |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [2974-minimum-number-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2974-minimum-number-game) |
 ## Stack
 |  |
 | ------- |
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0258-add-digits) |
 | [0682-baseball-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0844-backspace-string-compare) |
+| [2974-minimum-number-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3360-stone-removal-game) |
 ## Dynamic Programming
 |  |
@@ -625,6 +628,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0973-k-closest-points-to-origin) |
+| [2974-minimum-number-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2974-minimum-number-game) |
 ## Bucket Sort
 |  |
 | ------- |
