@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0407-trapping-rain-water-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0414-third-maximum-number](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0414-third-maximum-number) |
 | [0416-partition-equal-subset-sum](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0496-next-greater-element-i](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0496-next-greater-element-i) |
@@ -407,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0200-number-of-islands) |
+| [0407-trapping-rain-water-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Tree
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0322-coin-change) |
+| [0407-trapping-rain-water-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0785-is-graph-bipartite](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0785-is-graph-bipartite) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1971-find-if-path-exists-in-graph](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -613,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0355-design-twitter) |
+| [0407-trapping-rain-water-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0407-trapping-rain-water-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0973-k-closest-points-to-origin) |
