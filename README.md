@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0844-backspace-string-compare) |
 | [1447-simplified-fractions](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1447-simplified-fractions) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2288-apply-discount-to-prices](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2288-apply-discount-to-prices) |
 | [3884-first-matching-character-from-both-ends](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1901-find-a-peak-element-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1901-find-a-peak-element-ii) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2974-minimum-number-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2974-minimum-number-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0844-backspace-string-compare](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
