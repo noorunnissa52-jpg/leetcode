@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0392-is-subsequence) |
+| [0420-strong-password-checker](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0551-student-attendance-record-i](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0551-student-attendance-record-i) |
 | [0844-backspace-string-compare](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0844-backspace-string-compare) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0055-jump-game) |
+| [0420-strong-password-checker](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0420-strong-password-checker) |
 ## Backtracking
 |  |
 | ------- |
@@ -617,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0355-design-twitter) |
 | [0407-trapping-rain-water-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0407-trapping-rain-water-ii) |
+| [0420-strong-password-checker](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0420-strong-password-checker) |
 | [0451-sort-characters-by-frequency](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0506-relative-ranks) |
 | [0973-k-closest-points-to-origin](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0973-k-closest-points-to-origin) |
