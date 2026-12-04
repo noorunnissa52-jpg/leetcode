@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1901-find-a-peak-element-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1901-find-a-peak-element-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/noorunnissa52-jpg/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Trie
 |  |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0633-sum-of-square-numbers](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0875-koko-eating-bananas](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1201-ugly-number-iii) |
+| [1901-find-a-peak-element-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## String Matching
 |  |
 | ------- |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0074-search-a-2d-matrix) |
 | [0200-number-of-islands](https://github.com/noorunnissa52-jpg/leetcode/tree/master/0200-number-of-islands) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1901-find-a-peak-element-ii](https://github.com/noorunnissa52-jpg/leetcode/tree/master/1901-find-a-peak-element-ii) |
 ## Tree
 |  |
 | ------- |
